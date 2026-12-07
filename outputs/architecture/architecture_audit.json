@@ -1,0 +1,96 @@
+{
+  "hybrid_model": "Qwen/Qwen3.5-2B",
+  "full_attention_model": "Qwen/Qwen2.5-1.5B",
+  "hybrid": {
+    "model_type": "qwen3_5_text",
+    "hidden_size": 2048,
+    "num_hidden_layers": 24,
+    "full_attention_layers": 6,
+    "linear_attention_layers": 18,
+    "num_heads": 8,
+    "num_kv_heads": 2,
+    "head_dim": 256,
+    "intermediate_size": 6144,
+    "vocab_size": 248320,
+    "dense_parameter_estimates": {
+      "token_embedding": 508559360,
+      "lm_head_untied": 0,
+      "gated_mlp_per_layer": 37748736,
+      "gated_mlp_all_layers": 905969664,
+      "full_attention_projections_per_layer": 10485760,
+      "full_attention_projections_all_full_layers": 62914560,
+      "rmsnorm_scales_approx": 100352,
+      "known_components_lower_bound_not_exact_total": 1477543936
+    },
+    "kv_cache": [
+      {
+        "sequence": 32768,
+        "hybrid_full_kv_cache_bytes": 402653184,
+        "full_attention_counterfactual_kv_cache_bytes": 1610612736,
+        "hybrid_full_kv_cache_gib": 0.375,
+        "full_attention_counterfactual_kv_cache_gib": 1.5,
+        "full_vs_hybrid_full_kv_ratio": 4.0
+      },
+      {
+        "sequence": 262144,
+        "hybrid_full_kv_cache_bytes": 3221225472,
+        "full_attention_counterfactual_kv_cache_bytes": 12884901888,
+        "hybrid_full_kv_cache_gib": 3.0,
+        "full_attention_counterfactual_kv_cache_gib": 12.0,
+        "full_vs_hybrid_full_kv_ratio": 4.0
+      }
+    ],
+    "caveats": [
+      "KV values count only conventional full-attention K and V, batch=1, no beam search, no cache quantization.",
+      "Linear-attention recurrent state and convolution state are excluded from hybrid KV estimates.",
+      "Known-components parameter tally excludes implementation-specific linear-attention blocks, gates, conv, biases, MTP and multimodal vision; do not present as exact total.",
+      "Config-derived values are theoretical, not peak allocated GPU memory."
+    ]
+  },
+  "full_attention": {
+    "model_type": "qwen2",
+    "hidden_size": 1536,
+    "num_hidden_layers": 28,
+    "full_attention_layers": 28,
+    "linear_attention_layers": 0,
+    "num_heads": 12,
+    "num_kv_heads": 2,
+    "head_dim": 128,
+    "intermediate_size": 8960,
+    "vocab_size": 151936,
+    "dense_parameter_estimates": {
+      "token_embedding": 233373696,
+      "lm_head_untied": 0,
+      "gated_mlp_per_layer": 41287680,
+      "gated_mlp_all_layers": 1156055040,
+      "full_attention_projections_per_layer": 5505024,
+      "full_attention_projections_all_full_layers": 154140672,
+      "rmsnorm_scales_approx": 87552,
+      "known_components_lower_bound_not_exact_total": 1543656960
+    },
+    "kv_cache": [
+      {
+        "sequence": 32768,
+        "hybrid_full_kv_cache_bytes": 939524096,
+        "full_attention_counterfactual_kv_cache_bytes": 939524096,
+        "hybrid_full_kv_cache_gib": 0.875,
+        "full_attention_counterfactual_kv_cache_gib": 0.875,
+        "full_vs_hybrid_full_kv_ratio": 1.0
+      },
+      {
+        "sequence": 262144,
+        "hybrid_full_kv_cache_bytes": 7516192768,
+        "full_attention_counterfactual_kv_cache_bytes": 7516192768,
+        "hybrid_full_kv_cache_gib": 7.0,
+        "full_attention_counterfactual_kv_cache_gib": 7.0,
+        "full_vs_hybrid_full_kv_ratio": 1.0
+      }
+    ],
+    "caveats": [
+      "KV values count only conventional full-attention K and V, batch=1, no beam search, no cache quantization.",
+      "Linear-attention recurrent state and convolution state are excluded from hybrid KV estimates.",
+      "Known-components parameter tally excludes implementation-specific linear-attention blocks, gates, conv, biases, MTP and multimodal vision; do not present as exact total.",
+      "Config-derived values are theoretical, not peak allocated GPU memory."
+    ]
+  }
+}

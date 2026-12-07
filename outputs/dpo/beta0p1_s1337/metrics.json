@@ -1,0 +1,21 @@
+{
+ "name": "hw3_dpo_beta0p1_s1337",
+ "seed": 1337,
+ "method": "dpo",
+ "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+ "params": 139399488,
+ "trainable_params": 4884480,
+ "device": "mps (precision=fp32, compile=no)",
+ "dtype": "float32",
+ "before_val_reward_acc": 0.5,
+ "before_val_reward_margin": -3.207813696287138e-07,
+ "before_val_policy_prefers_chosen": 0.5227272727272727,
+ "after_val_reward_acc": 0.6079545454545454,
+ "after_val_reward_margin": 0.0688910962145945,
+ "after_val_policy_prefers_chosen": 0.5454545454545454,
+ "steps": 100,
+ "train_time_sec": 297.9,
+ "peak_mem_mb": 2325.8,
+ "n_train_examples": 800,
+ "n_val_examples": 87
+}

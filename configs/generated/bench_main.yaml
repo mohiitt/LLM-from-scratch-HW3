@@ -1,0 +1,28 @@
+name: hw3_main
+out_dir: /Users/mohit/LLM-from-scratch-HW3/outputs/benchmarks
+batch_size: 8
+device: auto
+models:
+- name: SmolLM2-135M
+  hf: HuggingFaceTB/SmolLM2-135M
+  dtype: float32
+- name: SmolLM2-360M
+  hf: HuggingFaceTB/SmolLM2-360M
+  dtype: float32
+- name: Qwen2.5-0.5B
+  hf: Qwen/Qwen2.5-0.5B
+  dtype: float32
+task_groups:
+  knowledge:
+    tasks:
+    - arc_easy
+    - arc_challenge
+    - hellaswag
+    - mmlu
+    num_fewshot: 0
+    limit: 300
+  math:
+    tasks:
+    - gsm8k
+    num_fewshot: 5
+    limit: 100

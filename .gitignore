@@ -1,0 +1,34 @@
+__pycache__/
+.pytest_cache/
+.DS_Store
+.venv/
+hf_cache/
+.cache/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Model weights and large files
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.zip
+
+# Runtime files
+*.pid
+*.nohup
+*.log
+
+# Tool-generated / local caches
+.rocketride/
+
+# Duplicate packaged evidence (keep locally)
+HW3_Iteration_03_Evidence/
+
+# Heavy output artifacts (lightweight metrics/plots staged explicitly)
+outputs/**/adapter/
+outputs/logs/

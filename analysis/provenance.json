@@ -1,0 +1,22 @@
+{
+  "python": "3.14.4 (main, Apr  7 2026, 13:13:20) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "processor": "arm",
+  "instructor_checkout": "/Users/mohit/LLM-from-scratch-HW1/DeepDataMiningLearning/DeepDataMiningLearning/llm",
+  "instructor_git_head": "8418fc1bae85657190f11749483bf2e729b9702c",
+  "instructor_git_dirty": true,
+  "hw3_git_head": null,
+  "hw3_git_dirty": null,
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.26.0",
+    "peft": "0.22.0",
+    "lm-eval": "0.4.13",
+    "datasets": "5.1.0",
+    "huggingface-hub": "2.4.0",
+    "numpy": "2.5.4",
+    "PyYAML": "6.0.3",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1"
+  }
+}

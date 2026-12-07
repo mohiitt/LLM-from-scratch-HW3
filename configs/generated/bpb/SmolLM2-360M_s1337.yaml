@@ -1,0 +1,12 @@
+name: hw3_bpb_SmolLM2-360M_s1337
+model:
+  name: HuggingFaceTB/SmolLM2-360M
+data:
+  format: golf_val
+  eval_docs: 200
+train:
+  method: eval_bpb
+  ctx_len: 1024
+seed: 1337
+run_dir: /Users/mohit/LLM-from-scratch-HW3/outputs/bpb/SmolLM2-360M_s1337
+out_dir: /Users/mohit/LLM-from-scratch-HW3/outputs/bpb

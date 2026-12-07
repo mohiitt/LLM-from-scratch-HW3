@@ -1,0 +1,39 @@
+name: hw3_alignment_tax
+out_dir: /Users/mohit/LLM-from-scratch-HW3/outputs/benchmarks
+batch_size: 8
+device: auto
+models:
+- name: base_sft_model
+  hf: HuggingFaceTB/SmolLM2-135M
+  dtype: float32
+- name: sft_rank4_s1337
+  hf: HuggingFaceTB/SmolLM2-135M
+  dtype: float32
+  peft: /Users/mohit/LLM-from-scratch-HW3/outputs/sft/rank4_s1337/adapter
+- name: sft_rank4_s42
+  hf: HuggingFaceTB/SmolLM2-135M
+  dtype: float32
+  peft: /Users/mohit/LLM-from-scratch-HW3/outputs/sft/rank4_s42/adapter
+- name: sft_rank16_s1337
+  hf: HuggingFaceTB/SmolLM2-135M
+  dtype: float32
+  peft: /Users/mohit/LLM-from-scratch-HW3/outputs/sft/rank16_s1337/adapter
+- name: sft_rank16_s42
+  hf: HuggingFaceTB/SmolLM2-135M
+  dtype: float32
+  peft: /Users/mohit/LLM-from-scratch-HW3/outputs/sft/rank16_s42/adapter
+- name: sft_rank64_s1337
+  hf: HuggingFaceTB/SmolLM2-135M
+  dtype: float32
+  peft: /Users/mohit/LLM-from-scratch-HW3/outputs/sft/rank64_s1337/adapter
+- name: sft_rank64_s42
+  hf: HuggingFaceTB/SmolLM2-135M
+  dtype: float32
+  peft: /Users/mohit/LLM-from-scratch-HW3/outputs/sft/rank64_s42/adapter
+task_groups:
+  knowledge:
+    tasks:
+    - arc_easy
+    - arc_challenge
+    num_fewshot: 0
+    limit: 300

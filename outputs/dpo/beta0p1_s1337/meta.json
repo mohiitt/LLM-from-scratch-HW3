@@ -1,0 +1,15 @@
+{
+ "name": "hw3_dpo_beta0p1_s1337",
+ "seed": 1337,
+ "date": "2026-12-05T09:22:54",
+ "git": {
+  "commit": "8418fc1bae85657190f11749483bf2e729b9702c",
+  "branch": "main",
+  "dirty": true
+ },
+ "host": "MOHITs-MacBook-Air-3.local",
+ "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+ "torch": "2.15.0",
+ "device": "mps (precision=fp32, compile=no)",
+ "command": "/Users/mohit/LLM-from-scratch-HW1/DeepDataMiningLearning/DeepDataMiningLearning/llm/nanolm/finetune.py -c /Users/mohit/LLM-from-scratch-HW3/configs/generated/dpo/beta0p1_s1337.yaml"
+}

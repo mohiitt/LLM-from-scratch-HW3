@@ -1,0 +1,215 @@
+study,model,task,metric,value,n,stderr,chance_approx,chance_note
+crosscheck_lm_eval,HuggingFaceTB__SmolLM2-135M,arc_easy,"acc_norm,none",0.5533333333333333,300,0.02875077754106669,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+crosscheck_lm_eval,HuggingFaceTB__SmolLM2-135M,arc_easy,"acc_norm,none",0.5533333333333333,300,0.02875077754106669,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_alignment_tax,base_sft_model,arc_easy,"acc_norm,none",0.5533333333333333,300,0.02875077754106669,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_alignment_tax,base_sft_model,arc_challenge,"acc_norm,none",0.27666666666666667,300,0.025870931391123536,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_alignment_tax,sft_rank16_s1337,arc_easy,"acc_norm,none",0.56,300,0.028706798281217784,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_alignment_tax,sft_rank16_s1337,arc_challenge,"acc_norm,none",0.28,300,0.02596627604487782,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_alignment_tax,sft_rank16_s42,arc_easy,"acc_norm,none",0.5366666666666666,300,0.028837890554337213,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_alignment_tax,sft_rank16_s42,arc_challenge,"acc_norm,none",0.28,300,0.02596627604487782,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_alignment_tax,sft_rank4_s1337,arc_easy,"acc_norm,none",0.56,300,0.028706798281217784,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_alignment_tax,sft_rank4_s1337,arc_challenge,"acc_norm,none",0.2833333333333333,300,0.026059845940064916,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_alignment_tax,sft_rank4_s42,arc_easy,"acc_norm,none",0.5333333333333333,300,0.028851417827642025,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_alignment_tax,sft_rank4_s42,arc_challenge,"acc_norm,none",0.2733333333333333,300,0.02577379228278591,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_alignment_tax,sft_rank64_s1337,arc_easy,"acc_norm,none",0.5566666666666666,300,0.028729443073160024,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_alignment_tax,sft_rank64_s1337,arc_challenge,"acc_norm,none",0.28,300,0.02596627604487782,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_alignment_tax,sft_rank64_s42,arc_easy,"acc_norm,none",0.5366666666666666,300,0.028837890554337213,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_alignment_tax,sft_rank64_s42,arc_challenge,"acc_norm,none",0.27,300,0.02567483835226067,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_main,Qwen2.5-0.5B,arc_easy,"acc_norm,none",0.57,300,0.02863096997084751,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_main,Qwen2.5-0.5B,arc_challenge,"acc_norm,none",0.32666666666666666,300,0.027122634635122614,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_main,Qwen2.5-0.5B,hellaswag,"acc_norm,none",0.49666666666666665,300,0.02891510401902553,0.25,nominal four-choice chance
+hw3_main,Qwen2.5-0.5B,mmlu_abstract_algebra,"acc,none",0.33,100,0.04725815626252609,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_anatomy,"acc,none",0.42962962962962964,135,0.04276349494376599,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_astronomy,"acc,none",0.4868421052631579,152,0.04067533136309172,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_college_biology,"acc,none",0.4652777777777778,144,0.04171115858181617,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_college_chemistry,"acc,none",0.35,100,0.04793724854411023,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_college_computer_science,"acc,none",0.33,100,0.04725815626252609,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_college_mathematics,"acc,none",0.29,100,0.045604802157206865,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_college_physics,"acc,none",0.29411764705882354,102,0.04533838195929776,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_computer_security,"acc,none",0.72,100,0.045126085985421296,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_conceptual_physics,"acc,none",0.4127659574468085,235,0.03218471141400345,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_electrical_engineering,"acc,none",0.5724137931034483,145,0.041227371113703344,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_elementary_mathematics,"acc,none",0.33666666666666667,300,0.02732941756218688,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_high_school_biology,"acc,none",0.53,300,0.028863651326417043,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_high_school_chemistry,"acc,none",0.458128078817734,203,0.035056301407857406,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_high_school_computer_science,"acc,none",0.54,100,0.05009082659620331,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_high_school_mathematics,"acc,none",0.36666666666666664,270,0.029381620726464993,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_high_school_physics,"acc,none",0.32450331125827814,151,0.038227469376587574,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_high_school_statistics,"acc,none",0.38425925925925924,216,0.03317354514310747,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_machine_learning,"acc,none",0.38392857142857145,112,0.04616143075028549,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_business_ethics,"acc,none",0.52,100,0.05021167315686783,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_clinical_knowledge,"acc,none",0.539622641509434,265,0.030676096599389177,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_college_medicine,"acc,none",0.4913294797687861,173,0.038118909889404126,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_global_facts,"acc,none",0.3,100,0.04605661864718382,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_human_aging,"acc,none",0.5291479820627802,223,0.03350073248773405,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_management,"acc,none",0.6310679611650486,103,0.0477761518115674,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_marketing,"acc,none",0.7521367521367521,234,0.028286324075564397,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_medical_genetics,"acc,none",0.53,100,0.05016135580465919,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_miscellaneous,"acc,none",0.5166666666666667,300,0.02889967782985893,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_nutrition,"acc,none",0.6166666666666667,300,0.02811757974289911,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_professional_accounting,"acc,none",0.38652482269503546,282,0.02904919034254345,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_professional_medicine,"acc,none",0.4485294117647059,272,0.03021147960912163,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_virology,"acc,none",0.463855421686747,166,0.038823108508905954,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_econometrics,"acc,none",0.3508771929824561,114,0.044895393502707,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_high_school_geography,"acc,none",0.5858585858585859,198,0.03509438348879632,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_high_school_government_and_politics,"acc,none",0.5854922279792746,193,0.035553003195576686,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_high_school_macroeconomics,"acc,none",0.4866666666666667,300,0.02890546361555501,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_high_school_microeconomics,"acc,none",0.5168067226890757,238,0.03246013680375308,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_high_school_psychology,"acc,none",0.66,300,0.027395285584216902,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_human_sexuality,"acc,none",0.5648854961832062,131,0.04348208051644857,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_professional_psychology,"acc,none",0.42333333333333334,300,0.028573804116352318,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_public_relations,"acc,none",0.5909090909090909,110,0.04709306978661896,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_security_studies,"acc,none",0.6040816326530613,245,0.03130802899065682,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_sociology,"acc,none",0.6915422885572139,201,0.03265819588512699,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_us_foreign_policy,"acc,none",0.76,100,0.04292346959909278,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_formal_logic,"acc,none",0.35714285714285715,126,0.04285714285714286,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_high_school_european_history,"acc,none",0.5878787878787879,165,0.03843566993588712,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_high_school_us_history,"acc,none",0.5245098039215687,204,0.035050931943487976,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_high_school_world_history,"acc,none",0.6075949367088608,237,0.03178471874564724,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_international_law,"acc,none",0.7355371900826446,121,0.04026187527591209,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_jurisprudence,"acc,none",0.6203703703703703,108,0.04691521224077746,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_logical_fallacies,"acc,none",0.49079754601226994,163,0.03927705600787439,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_moral_disputes,"acc,none",0.5133333333333333,300,0.02890546361555501,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_moral_scenarios,"acc,none",0.25,300,0.025041771123531665,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_philosophy,"acc,none",0.5133333333333333,300,0.02890546361555501,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_prehistory,"acc,none",0.5133333333333333,300,0.02890546361555501,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_professional_law,"acc,none",0.3566666666666667,300,0.02770216390105995,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_world_religions,"acc,none",0.6023391812865497,171,0.037536389557616866,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_stem,"acc,none",0.42153344208809135,,0.008773229650499727,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_other,"acc,none",0.5233002291825821,,0.009568251136870463,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_social_sciences,"acc,none",0.5617283950617284,,0.009886241440430533,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu_humanities,"acc,none",0.49230769230769234,,0.009191245108623673,,not applicable / not defined
+hw3_main,Qwen2.5-0.5B,mmlu,"acc,none",0.4953245324532453,,0.004663447626093988,0.25,nominal four-choice chance
+hw3_main,Qwen2.5-0.5B,gsm8k,"exact_match,flexible-extract",0.34,100,0.04760952285695235,,not applicable / not defined
+hw3_main,SmolLM2-135M,arc_easy,"acc_norm,none",0.5533333333333333,300,0.02875077754106669,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_main,SmolLM2-135M,arc_challenge,"acc_norm,none",0.27666666666666667,300,0.025870931391123536,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_main,SmolLM2-135M,hellaswag,"acc_norm,none",0.43666666666666665,300,0.028682840061780172,0.25,nominal four-choice chance
+hw3_main,SmolLM2-135M,mmlu_abstract_algebra,"acc,none",0.26,100,0.0440844002276808,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_anatomy,"acc,none",0.23703703703703705,135,0.03673731683969509,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_astronomy,"acc,none",0.2565789473684211,152,0.035541803680256875,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_college_biology,"acc,none",0.24305555555555555,144,0.03586879280080337,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_college_chemistry,"acc,none",0.2,100,0.04020151261036849,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_college_computer_science,"acc,none",0.25,100,0.04351941398892446,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_college_mathematics,"acc,none",0.19,100,0.039427724440366255,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_college_physics,"acc,none",0.20588235294117646,102,0.040233822736177476,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_computer_security,"acc,none",0.28,100,0.045126085985421296,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_conceptual_physics,"acc,none",0.2553191489361702,235,0.028504856470514203,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_electrical_engineering,"acc,none",0.2620689655172414,145,0.03664666337225255,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_elementary_mathematics,"acc,none",0.29,300,0.026241737033622717,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_high_school_biology,"acc,none",0.23333333333333334,300,0.024459979523511425,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_high_school_chemistry,"acc,none",0.21674876847290642,203,0.02899033125251621,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_high_school_computer_science,"acc,none",0.25,100,0.04351941398892446,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_high_school_mathematics,"acc,none",0.23703703703703705,270,0.02592887613276605,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_high_school_physics,"acc,none",0.2582781456953642,151,0.03573705314763455,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_high_school_statistics,"acc,none",0.23148148148148148,216,0.028765111718046934,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_machine_learning,"acc,none",0.17857142857142858,112,0.03635209121577808,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_business_ethics,"acc,none",0.21,100,0.040936018074033236,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_clinical_knowledge,"acc,none",0.19622641509433963,265,0.0244423881311008,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_college_medicine,"acc,none",0.2138728323699422,173,0.03126511206173045,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_global_facts,"acc,none",0.26,100,0.0440844002276808,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_human_aging,"acc,none",0.21076233183856502,223,0.02737309550054016,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_management,"acc,none",0.22330097087378642,103,0.041235531898914324,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_marketing,"acc,none",0.2264957264957265,234,0.027421007295392878,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_medical_genetics,"acc,none",0.28,100,0.045126085985421296,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_miscellaneous,"acc,none",0.25333333333333335,300,0.025152082937711873,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_nutrition,"acc,none",0.26,300,0.025366873297069253,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_professional_accounting,"acc,none",0.23404255319148937,282,0.025257861359432372,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_professional_medicine,"acc,none",0.20220588235294118,272,0.024398192986654934,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_virology,"acc,none",0.2289156626506024,166,0.03270745277352474,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_econometrics,"acc,none",0.2631578947368421,114,0.041424397194893645,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_high_school_geography,"acc,none",0.21212121212121213,198,0.029126522834586777,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_high_school_government_and_politics,"acc,none",0.2694300518134715,193,0.03201867122877791,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_high_school_macroeconomics,"acc,none",0.27666666666666667,300,0.025870931391123536,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_high_school_microeconomics,"acc,none",0.29411764705882354,238,0.029597329730978093,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_high_school_psychology,"acc,none",0.25,300,0.025041771123531665,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_human_sexuality,"acc,none",0.2366412213740458,131,0.037276735755969174,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_professional_psychology,"acc,none",0.26,300,0.025366873297069253,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_public_relations,"acc,none",0.19090909090909092,110,0.03764425585984922,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_security_studies,"acc,none",0.2,245,0.0256073759865792,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_sociology,"acc,none",0.208955223880597,201,0.02874829893172869,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_us_foreign_policy,"acc,none",0.31,100,0.04648231987117317,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_formal_logic,"acc,none",0.23015873015873015,126,0.03764950879790609,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_high_school_european_history,"acc,none",0.23636363636363636,165,0.03317505930009174,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_high_school_us_history,"acc,none",0.27941176470588236,204,0.031493281045079584,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_high_school_world_history,"acc,none",0.21518987341772153,237,0.02675082699467617,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_international_law,"acc,none",0.24793388429752067,121,0.03941897526516304,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_jurisprudence,"acc,none",0.2222222222222222,108,0.04019107472557348,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_logical_fallacies,"acc,none",0.2085889570552147,163,0.03192193448934723,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_moral_disputes,"acc,none",0.25666666666666665,300,0.02526044198731046,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_moral_scenarios,"acc,none",0.26,300,0.025366873297069253,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_philosophy,"acc,none",0.25666666666666665,300,0.02526044198731046,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_prehistory,"acc,none",0.25,300,0.025041771123531665,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_professional_law,"acc,none",0.26,300,0.025366873297069253,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_world_religions,"acc,none",0.3157894736842105,171,0.03565079670708305,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_stem,"acc,none",0.24208809135399673,,0.00774556284841623,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_other,"acc,none",0.22918258212375858,,0.008221940478356208,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_social_sciences,"acc,none",0.248559670781893,,0.008761777181869044,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu_humanities,"acc,none",0.251520572450805,,0.008212662556510689,,not applicable / not defined
+hw3_main,SmolLM2-135M,mmlu,"acc,none",0.24284928492849284,,0.004107182296672384,0.25,nominal four-choice chance
+hw3_main,SmolLM2-135M,gsm8k,"exact_match,flexible-extract",0.02,100,0.014070529413628963,,not applicable / not defined
+hw3_main,SmolLM2-360M,arc_easy,"acc_norm,none",0.6633333333333333,300,0.02732941756218688,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_main,SmolLM2-360M,arc_challenge,"acc_norm,none",0.36333333333333334,300,0.027814616968981937,0.25,"ARC choice counts may vary; 0.25 is an indicative 4-choice chance, not exact"
+hw3_main,SmolLM2-360M,hellaswag,"acc_norm,none",0.5533333333333333,300,0.02875077754106669,0.25,nominal four-choice chance
+hw3_main,SmolLM2-360M,mmlu_abstract_algebra,"acc,none",0.21,100,0.040936018074033236,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_anatomy,"acc,none",0.2518518518518518,135,0.03749850709174019,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_astronomy,"acc,none",0.3026315789473684,152,0.03738520676119667,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_college_biology,"acc,none",0.2569444444444444,144,0.03653946969442102,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_college_chemistry,"acc,none",0.18,100,0.03861229196653691,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_college_computer_science,"acc,none",0.23,100,0.04229525846816507,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_college_mathematics,"acc,none",0.26,100,0.0440844002276808,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_college_physics,"acc,none",0.19607843137254902,102,0.03950581861179961,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_computer_security,"acc,none",0.35,100,0.04793724854411023,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_conceptual_physics,"acc,none",0.2765957446808511,235,0.029241883869628796,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_electrical_engineering,"acc,none",0.23448275862068965,145,0.03530625874346591,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_elementary_mathematics,"acc,none",0.23666666666666666,300,0.02458046343053873,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_high_school_biology,"acc,none",0.23666666666666666,300,0.02458046343053873,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_high_school_chemistry,"acc,none",0.2512315270935961,203,0.03051653073269444,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_high_school_computer_science,"acc,none",0.28,100,0.045126085985421296,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_high_school_mathematics,"acc,none",0.27037037037037037,270,0.027080372815145717,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_high_school_physics,"acc,none",0.23178807947019867,151,0.034454062719870504,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_high_school_statistics,"acc,none",0.27314814814814814,216,0.030388051301678112,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_machine_learning,"acc,none",0.26785714285714285,112,0.04203277291467762,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_business_ethics,"acc,none",0.26,100,0.0440844002276808,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_clinical_knowledge,"acc,none",0.2490566037735849,265,0.026616482980501673,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_college_medicine,"acc,none",0.24277456647398843,173,0.03269263806141769,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_global_facts,"acc,none",0.31,100,0.04648231987117317,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_human_aging,"acc,none",0.3004484304932735,223,0.030769352008229164,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_management,"acc,none",0.22330097087378642,103,0.041235531898914324,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_marketing,"acc,none",0.24358974358974358,234,0.02812096650391442,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_medical_genetics,"acc,none",0.25,100,0.04351941398892446,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_miscellaneous,"acc,none",0.31666666666666665,300,0.026901833738451123,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_nutrition,"acc,none",0.24333333333333335,300,0.024815184572325923,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_professional_accounting,"acc,none",0.25886524822695034,282,0.026129572527180806,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_professional_medicine,"acc,none",0.23161764705882354,272,0.025626533803777562,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_virology,"acc,none",0.28313253012048195,166,0.035072954313705176,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_econometrics,"acc,none",0.23684210526315788,114,0.03999423879281335,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_high_school_geography,"acc,none",0.25757575757575757,198,0.031156269519646826,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_high_school_government_and_politics,"acc,none",0.32642487046632124,193,0.03384028621143298,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_high_school_macroeconomics,"acc,none",0.34,300,0.027395285584216902,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_high_school_microeconomics,"acc,none",0.2857142857142857,238,0.02934457250063432,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_high_school_psychology,"acc,none",0.25333333333333335,300,0.025152082937711873,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_human_sexuality,"acc,none",0.20610687022900764,131,0.035477710041594654,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_professional_psychology,"acc,none",0.24333333333333335,300,0.024815184572325923,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_public_relations,"acc,none",0.35454545454545455,110,0.04582004841505413,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_security_studies,"acc,none",0.2612244897959184,245,0.028123429335142832,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_sociology,"acc,none",0.25870646766169153,201,0.030965903123573005,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_us_foreign_policy,"acc,none",0.26,100,0.0440844002276808,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_formal_logic,"acc,none",0.21428571428571427,126,0.03670066451047179,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_high_school_european_history,"acc,none",0.26666666666666666,165,0.03453131801885415,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_high_school_us_history,"acc,none",0.3088235294117647,204,0.03242661719827215,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_high_school_world_history,"acc,none",0.22362869198312235,237,0.02712329820522997,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_international_law,"acc,none",0.2644628099173554,121,0.04026187527591209,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_jurisprudence,"acc,none",0.28703703703703703,108,0.04373313040914761,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_logical_fallacies,"acc,none",0.26993865030674846,163,0.034878251684978955,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_moral_disputes,"acc,none",0.30666666666666664,300,0.026666666666666665,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_moral_scenarios,"acc,none",0.21,300,0.023555243542102446,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_philosophy,"acc,none",0.31333333333333335,300,0.02682505913963038,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_prehistory,"acc,none",0.23333333333333334,300,0.024459979523511425,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_professional_law,"acc,none",0.23,300,0.024337372337779037,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_world_religions,"acc,none",0.27485380116959063,171,0.03424042924691578,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_stem,"acc,none",0.2535073409461664,,0.007861036011801745,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_other,"acc,none",0.26279602750190983,,0.008604714010619352,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_social_sciences,"acc,none",0.2748971193415638,,0.009042642462173817,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu_humanities,"acc,none",0.2608228980322004,,0.008294180306234387,,not applicable / not defined
+hw3_main,SmolLM2-360M,mmlu,"acc,none",0.2623762376237624,,0.004209375324593235,0.25,nominal four-choice chance
+hw3_main,SmolLM2-360M,gsm8k,"exact_match,flexible-extract",0.05,100,0.021904291355759026,,not applicable / not defined

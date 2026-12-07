@@ -1,0 +1,13 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M",
+  "limit": 300,
+  "n": 300,
+  "n_flips_char_to_token": 115,
+  "n_correct_char": 166,
+  "n_correct_token": 165,
+  "acc_raw": 0.5833333333333334,
+  "acc_char_norm": 0.5533333333333333,
+  "acc_token_norm": 0.55,
+  "runtime_sec": 26.3,
+  "methodology": "ARC-Easy test, instructor arc_items prompt, zero-shot; character normalization excludes leading choice delimiter, token normalization divides by number of scored continuation tokens."
+}

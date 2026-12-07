@@ -1,0 +1,19 @@
+{
+ "name": "hw3_sft_rank4_s1337",
+ "seed": 1337,
+ "method": "sft",
+ "model": "HuggingFaceTB/SmolLM2-135M",
+ "params": 135736128,
+ "trainable_params": 1221120,
+ "device": "mps (precision=fp32, compile=no)",
+ "dtype": "float32",
+ "before_val_response_nll": 1.9971928247112811,
+ "before_val_response_ppl": 7.3683428097616535,
+ "after_val_response_nll": 1.7495358897681703,
+ "after_val_response_ppl": 5.75193252569365,
+ "steps": 250,
+ "train_time_sec": 274.4,
+ "peak_mem_mb": 2253.8,
+ "n_train_examples": 2000,
+ "n_val_examples": 100
+}

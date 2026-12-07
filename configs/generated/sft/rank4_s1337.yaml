@@ -1,0 +1,23 @@
+name: hw3_sft_rank4_s1337
+model:
+  name: HuggingFaceTB/SmolLM2-135M
+  lora: true
+  lora_r: 4
+data:
+  format: alpaca
+  dataset: yahma/alpaca-cleaned
+  n_train: 2000
+  n_val: 100
+  max_len: 256
+train:
+  method: sft
+  steps: 250
+  batch_size: 2
+  grad_accum: 4
+  lr: 2e-4
+  warmup_steps: 20
+  eval_every: 50
+  max_time_sec: 5400.0
+seed: 1337
+run_dir: /Users/mohit/LLM-from-scratch-HW3/outputs/sft/rank4_s1337
+out_dir: /Users/mohit/LLM-from-scratch-HW3/outputs/sft

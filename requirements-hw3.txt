@@ -1,0 +1,15 @@
+# Install into instructor's nanolm .venv. No torch version pinned here.
+numpy
+pyyaml
+pandas
+matplotlib
+scipy
+transformers
+peft
+accelerate
+lm-eval
+datasets
+huggingface_hub
+sentencepiece
+tiktoken
+pytest

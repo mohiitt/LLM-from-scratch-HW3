@@ -1,0 +1,43 @@
+# HW3: all configurations are generated from the instructor's source YAMLs.
+# Edit these values before running a full sweep. No instructor source is modified.
+models:
+  - {name: SmolLM2-135M, hf: HuggingFaceTB/SmolLM2-135M, dtype: float32}
+  - {name: SmolLM2-360M, hf: HuggingFaceTB/SmolLM2-360M, dtype: float32}
+  - {name: Qwen2.5-0.5B, hf: Qwen/Qwen2.5-0.5B, dtype: float32}
+benchmark:
+  slots: 1
+  # Use professor's B2_laptop.yaml tasks and sample limits unchanged.
+  # Small inference-only pilot: optional, reduced sample sizes, NOT final result.
+  quick_knowledge_limit: 20
+  quick_math_limit: 10
+crosscheck:
+  model: HuggingFaceTB/SmolLM2-135M
+  limit: 300
+sft:
+  model: HuggingFaceTB/SmolLM2-135M
+  seeds: [1337, 42]
+  ranks: [4, 16, 64]
+  n_train: 2000
+  n_val: 100
+  steps: 250
+  max_len: 256
+  batch_size: 2
+  grad_accum: 4
+  max_time_sec: 5400
+  # All ranks use exactly same data split/steps/LR; only LoRA rank and seed change.
+dpo:
+  model: HuggingFaceTB/SmolLM2-135M-Instruct
+  seed: 1337
+  betas: [0.05, 0.1, 0.5]
+  n_train: 800
+  n_val: 100
+  steps: 100
+  max_len: 256
+  batch_size: 2
+  grad_accum: 4
+  max_time_sec: 6300
+  # DPO reference is the same base model with LoRA adapter disabled.
+architecture:
+  hybrid_model: Qwen/Qwen3.5-2B
+  full_attention_model: Qwen/Qwen2.5-1.5B
+  dtype_bytes: 2

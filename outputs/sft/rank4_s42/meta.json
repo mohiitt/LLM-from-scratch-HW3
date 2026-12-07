@@ -1,0 +1,15 @@
+{
+ "name": "hw3_sft_rank4_s42",
+ "seed": 42,
+ "date": "2026-12-05T08:44:07",
+ "git": {
+  "commit": "8418fc1bae85657190f11749483bf2e729b9702c",
+  "branch": "main",
+  "dirty": true
+ },
+ "host": "MOHITs-MacBook-Air-3.local",
+ "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+ "torch": "2.15.0",
+ "device": "mps (precision=fp32, compile=no)",
+ "command": "/Users/mohit/LLM-from-scratch-HW1/DeepDataMiningLearning/DeepDataMiningLearning/llm/nanolm/finetune.py -c /Users/mohit/LLM-from-scratch-HW3/configs/generated/sft/rank4_s42.yaml"
+}
