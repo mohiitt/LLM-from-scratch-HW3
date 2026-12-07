@@ -20,7 +20,7 @@ Benchmarking, FineWeb BPB, LoRA SFT, and DPO preference tuning for the professor
 | **2** | Statistical corrections, scoring audit, revised write-up | `report/HW3_Iteration_02_Report.docx` · `outputs/scoring_audit/` · `analysis/` |
 | **3** | Paired McNemar benchmarks + 50-prompt generation-quality proxies | `outputs/iteration_03_followup/` · `scripts/hw3_iteration_03_followup.py` |
 
-**Submission report:** [`report/HW3_Final_Report.docx`](report/HW3_Final_Report.docx)
+**Submission report:** [`report/019130137-LLM-FROM-SCRATCH-HW3 REPORT.docx`](report/019130137-LLM-FROM-SCRATCH-HW3%20REPORT.docx) · [PDF](report/019130137-LLM-FROM-SCRATCH-HW3%20REPORT.pdf)
 
 ---
 
@@ -52,7 +52,8 @@ LLM-from-scratch-HW3/
 │   ├── architecture/  scoring_audit/
 │   └── iteration_03_followup/
 ├── report/
-│   ├── HW3_Final_Report.docx
+│   ├── 019130137-LLM-FROM-SCRATCH-HW3 REPORT.docx
+│   ├── 019130137-LLM-FROM-SCRATCH-HW3 REPORT.pdf
 │   ├── HW3_Iteration_01_Report.docx
 │   ├── HW3_Iteration_02_Report.docx
 │   └── HW3_REPORT_OUTLINE.md
@@ -131,7 +132,7 @@ More run notes: [`RUN_ALL_README.txt`](RUN_ALL_README.txt)
 
 | Document | Role |
 |---|---|
-| [`report/HW3_Final_Report.docx`](report/HW3_Final_Report.docx) | Final submission |
+| [`019130137-LLM-FROM-SCRATCH-HW3 REPORT.docx`](report/019130137-LLM-FROM-SCRATCH-HW3%20REPORT.docx) / [PDF](report/019130137-LLM-FROM-SCRATCH-HW3%20REPORT.pdf) | Final submission |
 | [`report/HW3_Iteration_01_Report.docx`](report/HW3_Iteration_01_Report.docx) | Original experiment write-up |
 | [`report/HW3_Iteration_02_Report.docx`](report/HW3_Iteration_02_Report.docx) | Revised analysis / corrections |
 | [`report/HW3_REPORT_OUTLINE.md`](report/HW3_REPORT_OUTLINE.md) | Section outline |
