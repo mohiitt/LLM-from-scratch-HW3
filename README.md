@@ -24,17 +24,84 @@ Benchmarking, FineWeb BPB, LoRA SFT, and DPO preference tuning for the professor
 
 ---
 
-## Highlights
+## Results
 
-| Study | Setup | Takeaway |
+Source tables: [`analysis/finetune_runs.csv`](analysis/finetune_runs.csv) · [`analysis/benchmark_results.csv`](analysis/benchmark_results.csv) · [`outputs/iteration_03_followup/`](outputs/iteration_03_followup/) · plots in [`analysis/`](analysis/)
+
+### FineWeb validation BPB (seed 1337, 200 docs)
+
+Lower is better.
+
+| Model | Params | Val BPB |
+|---|---:|---:|
+| SmolLM2-360M | 362M | **0.9279** |
+| Qwen2.5-0.5B | 494M | 0.9511 |
+| SmolLM2-135M | 135M | 1.0098 |
+
+### Zero-shot knowledge benchmarks (`acc_norm`, *n* ≈ 300; MMLU `acc`)
+
+| Model | ARC-Easy | ARC-Challenge | HellaSwag | MMLU |
+|---|---:|---:|---:|---:|
+| SmolLM2-135M | 0.553 ± 0.029 | 0.277 ± 0.026 | 0.437 ± 0.029 | 0.243 ± 0.004 |
+| SmolLM2-360M | **0.663 ± 0.027** | **0.363 ± 0.028** | **0.553 ± 0.029** | 0.262 ± 0.004 |
+| Qwen2.5-0.5B | 0.570 ± 0.029 | 0.327 ± 0.027 | 0.497 ± 0.029 | **0.495 ± 0.005** |
+
+Values are mean ± stderr from `outputs/benchmarks/hw3_main/summary.csv`.
+
+### SFT LoRA — held-out answer NLL (SmolLM2-135M, 250 steps, 2k train)
+
+| Rank | Seed | Before | After | Δ | Train time |
+|---|---:|---:|---:|---:|---:|
+| 4 | 1337 | 1.9972 | **1.7495** | −0.2477 | 274 s |
+| 4 | 42 | 1.9972 | **1.7495** | −0.2477 | 268 s |
+| 16 | 1337 | 1.9972 | 1.7517 | −0.2455 | 274 s |
+| 16 | 42 | 1.9972 | 1.7513 | −0.2459 | 280 s |
+| 64 | 1337 | 1.9972 | 1.7522 | −0.2450 | 299 s |
+| 64 | 42 | 1.9972 | 1.7519 | −0.2453 | 302 s |
+
+All six adapters cut held-out answer loss by ≈ **0.25 nats**. Rank-4 is slightly best; larger ranks do not help under this budget.
+
+![SFT rank vs answer loss](analysis/sft_rank_vs_answer_loss.png)
+
+### Alignment tax — paired McNemar (base vs SFT adapters, 300 items)
+
+Base SmolLM2-135M: ARC-Easy **0.553**, ARC-Challenge **0.277**, HellaSwag **0.437**.
+
+| Task | Adapter Δ (pp) range | Significant (*p* &lt; 0.05) |
 |---|---|---|
-| **FineWeb BPB** | 3 models · seed 1337 · 200 eval docs | SmolLM2-360M ≈ **0.928** · Qwen2.5-0.5B ≈ **0.951** · SmolLM2-135M ≈ **1.010** |
-| **SFT (LoRA)** | ranks 4 / 16 / 64 · seeds 1337 & 42 · 250 steps | Held-out answer loss drops (e.g. rank-16/1337: **1.997 → 1.752**) |
-| **Alignment tax** | Same ARC/HellaSwag items · base vs adapters | Paired deltas stay within noise; McNemar *p* mostly ≫ 0.05 |
-| **DPO** | β ∈ {0.05, 0.1, 0.5} · Instruct + LoRA | Reward accuracy / margin improve; generation proxies change modestly |
-| **Quality proxy (50 prompts)** | Greedy · 64-token cap | SFT raises EOS rate (**0 → 0.64**) and cuts 4-gram repetition vs base |
+| ARC-Easy | −2.00 … +0.67 | **0 / 6** |
+| ARC-Challenge | −0.67 … +0.67 | **0 / 6** |
+| HellaSwag | +0.33 … +2.00 | **0 / 6** |
 
-Plots and tables: [`analysis/`](analysis/) · paired results: [`outputs/iteration_03_followup/`](outputs/iteration_03_followup/)
+SFT improves instruction-style held-out loss but does **not** produce a statistically clear accuracy gain or tax on these matched knowledge items.
+
+### DPO — validation reward metrics (Instruct + LoRA r=16, 100 steps)
+
+| β | Reward acc (before → after) | Reward margin (before → after) |
+|---|---|---|
+| 0.05 | 0.500 → **0.608** | ≈0 → **0.036** |
+| 0.10 | 0.500 → **0.608** | ≈0 → **0.069** |
+| 0.50 | 0.500 → **0.614** | ≈0 → **0.259** |
+
+Higher β yields a larger reward margin; accuracy gains plateau near **0.61**.
+
+![DPO β vs reward accuracy](analysis/dpo_beta_vs_reward_accuracy.png)
+![DPO β vs reward margin](analysis/dpo_beta_vs_reward_margin.png)
+
+### Generation-quality proxies (50 held-out Alpaca prompts, greedy, 64-token cap)
+
+| Model | EOS rate | Mean gen. tokens | Repeated 4-gram rate |
+|---|---:|---:|---:|
+| base SFT (SmolLM2-135M) | 0.00 | 64.0 | 0.435 |
+| SFT rank-16 / seed 1337 | **0.64** | **41.4** | **0.094** |
+| Instruct base | 0.24 | 53.8 | 0.091 |
+| DPO β=0.05 | 0.16 | 56.8 | 0.041 |
+| DPO β=0.10 | 0.16 | 56.8 | 0.042 |
+| DPO β=0.50 | 0.18 | 56.5 | 0.042 |
+
+SFT sharply raises EOS termination and cuts repetition vs the raw base. Relative to Instruct, DPO mainly lowers the repeated-4-gram rate (≈ **−0.05**); these are proxy metrics, not human preference scores.
+
+![Benchmark chance / SE context](analysis/benchmark_with_chance_and_se.png)
 
 ---
 
